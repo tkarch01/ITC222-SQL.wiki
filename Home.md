@@ -1,6 +1,5 @@
 ## Welcome to the ITC222-SQL wiki!
-The following are the details of the assignments along with some notes. The completed assignments are in the repo folders.
-(If the page link is red then the page hasn't been created yet.)
+The following are the details of the assignments along with some notes. The completed assignments are in the repo folders. If the page link is red then the page hasn't been created yet.
 
 1. [[Creating Tables |Creating Tables]]  
 1. [[Selects One|Selects One]]  
