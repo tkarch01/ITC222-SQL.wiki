@@ -1,0 +1,26 @@
+# Creating Tables
+
+## Add the following tables to metroAlt with the following columns and constraints
+
+* ### BusService
+BusServiceKey int identity primary key
+BusServiceName variable character, required
+BusServiceDescription variable character
+* ### Maintenance
+MaintenanceKey int, an identity, primary key
+MainenanceDate Date, required
+Buskey int foreign key related to Bus, required
+* ### MaintenanceDetail (we will use Alter table statements to add Keys to this table)
+MaintenanceDetailKey int identity 
+Maintenancekey int  required
+EmployeeKey int  required
+BusServiceKey int  required
+MaintenanceNotes  variable character
+ 
+
+* Use alter table to add a primary key constraint to Maintenance detail setting MaintenanceDetailKey as the primary key
+* Use alter table to set MaintenceKey as a foreign key
+* Use alter table to set EmployeeKey as a foreign key
+* Use alter table to set BusServiceKey as a foreign key
+* Add a column to BusType named BusTypeAccessible. Its data type should be bit 0 for no and 1 for yes.
+* Use alter table to Add a constraint to email in the Employee table to make sure each email is unique
