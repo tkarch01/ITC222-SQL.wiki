@@ -20,6 +20,7 @@ Use the table EmployeePoisition
 1. List all the employee keys and their hourly wage for those with PositionKey equal to 2 (mechanics)
 1. Return the top 10 of the query for question 11
 1. Using the same query offset by 20 and list 10
+
 Use the table BusScheduleAssignment
 
 1. Return the busdriverKey and the busrouteKey but remove all duplicates
