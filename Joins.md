@@ -5,7 +5,6 @@
 1. What is the total cost of all the busses at bus barn 3
 1. What is the total cost per type of bus at bus barn 3
 1. List the last name, first name, email, position name and hourly pay for each employee
-1. List the bus driver’s last name  the shift times, the bus number (key)  and the bus type 
-1. for each bus on route 43
+1. List the bus driver’s last name  the shift times, the bus number (key)  and the bus type for each bus on route 43
 1. Return all the positions that no employee holds.
 1. Get the employee key, first name, last name, position key for every driver (position key=1) who has never been assigned to a shift. (This is hard it involves an inner join of several tables and then an outer join with BusscheduleAssignment.)
