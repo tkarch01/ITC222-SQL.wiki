@@ -15,13 +15,9 @@ The Total  is the grand total for all the years. The Percent is Annual Total / G
 Create a new table called EmployeeLite. It should have the following structure:
 
 EmployeeZ
-
 EmployeeKey int,
-
 EmployeeLastName nvarchar(255),
-
 EmployeeFirstName nvarchar(255),
-
 EmployeeEmail Nvarchar(255)
 
 Use an insert with a subquery to copy all the employees from the employee table whose last name starts with “Z.”
